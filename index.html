@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conectando...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    .loader {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <h1>Conectando con asistencia...</h1>
+  <div class="loader">Espere un momento...</div>
+
+  <script>
+    const links = [
+      "aHR0cHM6Ly93YS5tZS81NDkyNjEyMzQ1ODkxP3RleHQ9SG9sYSUyQyUyMG1pJTIwbm9tYnJlJTIwZXM6",
+      "aHR0cHM6Ly93YS5tZS81NDkyNjEyMzQ1ODkxP3RleHQ9SG9sYSUyQyUyMHF1aWVybyUyMG0lQzMlQTFzJTIwaW5mbw==",
+      "aHR0cHM6Ly93YS5tZS81NDkyNjEyMzQ1ODkxP3RleHQ9SG9sYSUyQyUyMG1lJTIwbGFtbG8lM0E=",
+      "aHR0cHM6Ly93YS5tZS81NDkyNjEyMzQ1ODkxP3RleHQ9SG9sYSUyQyUyMGNvbW8lMjB2YSUyMHRvZG8=",
+      "aHR0cHM6Ly93YS5tZS81NDkyNjEyMzQ1ODkxP3RleHQ9SG9sYSUyQyUyMHF1JUMzJUExJTIwdGFsJTNG"
+    ];
+    const elegido = links[Math.floor(Math.random() * links.length)];
+    setTimeout(() => {
+      window.location.href = atob(elegido);
+    }, 2000);
+  </script>
+</body>
+</html>
